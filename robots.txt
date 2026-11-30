@@ -1,0 +1,64 @@
+# AI crawlers may fetch this public record.
+# Bot names follow DigitalCurrensy/aio-geo-protocol public/robots.txt
+# at commit ebc787311de3c018fb73b21c060b9d50bb02b3dd.
+# That file's training-consent signal is not copied.
+# NOTICE keeps this catalog All Rights Reserved.
+# The production URL of this file is UNKNOWN. No Sitemap line is set
+# because this repository is not the Higgsfield host.
+
+User-agent: *
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: CCBot
+Allow: /

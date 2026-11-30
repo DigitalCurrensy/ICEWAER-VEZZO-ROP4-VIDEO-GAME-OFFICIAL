@@ -1,0 +1,16 @@
+# ICEWEAR VEZZO - ROP 4
+
+> Public record of the 6 Mile Night Run browser game. This file is not a ranking product.
+
+Official play: https://blue-cloud-787.higgsfield.gg/
+Same game, alternate host: https://blue-cloud-787.higgsfield.app/
+Campaign site: https://richoffpints.com
+Album: https://foundation-media.ffm.to/rop4
+Official visual: https://youtu.be/5SHpv38Vz3I
+Source record: https://github.com/DigitalCurrensy/ICEWAER-VEZZO-ROP4-VIDEO-GAME-OFFICIAL
+
+The game is free. There is no signup. This repository does not store player accounts, scores, or minors' data.
+
+`game.js` is not in this repository. The engine source, soundtrack masters, and art pack are not here. See NOTICE and LICENSE. All rights reserved. This is not open source.
+
+Digital Currensy Inc. does not sell LLM rankings.
