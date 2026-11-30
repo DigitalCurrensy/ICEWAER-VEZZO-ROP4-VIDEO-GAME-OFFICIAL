@@ -1,0 +1,173 @@
+{
+  "name": "ICEWAER-VEZZO-ROP4-VIDEO-GAME-OFFICIAL",
+  "repo": "DigitalCurrensy/ICEWAER-VEZZO-ROP4-VIDEO-GAME-OFFICIAL",
+  "track": "track-2-product",
+  "concept_id": 55,
+  "concept_note": "DigitalCurrensy/dci-concept-ledger MASTER.json repo_index parent 55 at commit 049670cca086fa75bb7c0738ff573dfcd756de7c. Row name: Icewear Vezzo ROP 4. Status on that commit: shipped. House on that row: none. The website repo shares the row.",
+  "observed_at": "2026-11-30",
+  "pin_source": "GitHub REST GET /repos/DigitalCurrensy/<repo>/branches/main commit.sha. git ls-remote from this agent returned Repository not found for the private repos.",
+  "self_base": {
+    "repo": "DigitalCurrensy/ICEWAER-VEZZO-ROP4-VIDEO-GAME-OFFICIAL",
+    "sha": "9105580dde2bdd0a70a4daa41fc1c5b9debade54",
+    "ref": "refs/heads/main"
+  },
+  "houses": {
+    "schema-house": {
+      "repo": "DigitalCurrensy/schema-house",
+      "sha": "1c9297325887cc9323528aff7cc9653964f78203",
+      "ref": "refs/heads/main"
+    },
+    "api-house": {
+      "repo": "DigitalCurrensy/api-house",
+      "sha": "dbdf25ae145c1a7cc3f2cf13454ddb14bb142269",
+      "ref": "refs/heads/main"
+    },
+    "data-house": {
+      "repo": "DigitalCurrensy/data-house",
+      "sha": "16d8b2d9c4f264e68ac900c30b3bbe482a7177e5",
+      "ref": "refs/heads/main"
+    },
+    "model-house": {
+      "repo": "DigitalCurrensy/model-house",
+      "sha": "7b952c7b145afb69448824ffb8634badc53dd5ee",
+      "ref": "refs/heads/main"
+    },
+    "media-house": {
+      "repo": "DigitalCurrensy/media-house",
+      "sha": "dbf36d9e9ed2f1ba7a145b0a3b99fbe1e0304b64",
+      "ref": "refs/heads/main"
+    },
+    "infra-house": {
+      "repo": "DigitalCurrensy/infra-house",
+      "sha": "518328609f1a9f1e9093300a15bdb4639e9c42ba",
+      "ref": "refs/heads/main"
+    },
+    "eval-house": {
+      "repo": "DigitalCurrensy/eval-house",
+      "sha": "db664586e9c44b2fb8888feff9b31ae60ec617fc",
+      "ref": "refs/heads/main"
+    },
+    "compliance-house": {
+      "repo": "DigitalCurrensy/compliance-house",
+      "sha": "6f1822bc5e1e04f3506ea25abf862c27a10b1d7b",
+      "ref": "refs/heads/main"
+    },
+    "gtm-house": {
+      "repo": "DigitalCurrensy/gtm-house",
+      "sha": "ff7ad6697ec955dc7a5cb93c7b10dcffa2af38cb",
+      "ref": "refs/heads/main"
+    },
+    "ui-house": {
+      "repo": "DigitalCurrensy/ui-house",
+      "sha": "3334fbf351bc34d6974c9f0704df794c67526b11",
+      "ref": "refs/heads/main"
+    },
+    "ux-house": {
+      "repo": "DigitalCurrensy/ux-house",
+      "sha": "81675ca5fb7d7497dce0b833e7b5e730389b9326",
+      "ref": "refs/heads/main"
+    }
+  },
+  "peers": {
+    "dci-auth": {
+      "repo": "DigitalCurrensy/dci-auth",
+      "sha": "37f37e61d3974d50daa1521c3a5139d8a3ae880b",
+      "ref": "refs/heads/main"
+    },
+    "dci-toolkit": {
+      "repo": "DigitalCurrensy/dci-toolkit",
+      "sha": "46d5fca9b19273ed5b85497d452f663dc2af5c74",
+      "ref": "refs/heads/main"
+    },
+    "dci-agent-mesh": {
+      "repo": "DigitalCurrensy/dci-agent-mesh",
+      "sha": "427dbb384ec43f0be8800deb836ec88a37943993",
+      "ref": "refs/heads/main"
+    },
+    "dci-cli-house": {
+      "repo": "DigitalCurrensy/dci-cli-house",
+      "sha": "3f639f1f8400fb00cb191756cd6977614c29ec0a",
+      "ref": "refs/heads/main"
+    },
+    "dci-brand-research-kit": {
+      "repo": "DigitalCurrensy/dci-brand-research-kit",
+      "sha": "a502431c0f6976871036c4c74c943294fd6e9e6b",
+      "ref": "refs/heads/main"
+    },
+    "dci-workflow-engine": {
+      "repo": "DigitalCurrensy/dci-workflow-engine",
+      "sha": "cc4173dc4925cd0ed00102e0cdbae45aa76a53d2",
+      "ref": "refs/heads/main"
+    },
+    "dci-layer-engine": {
+      "repo": "DigitalCurrensy/dci-layer-engine",
+      "sha": "b428ff0a14df98c5c3b8fb07c7f640e0486a79b5",
+      "ref": "refs/heads/main"
+    },
+    "schema-house-app": {
+      "repo": "DigitalCurrensy/schema-house-app",
+      "sha": "1267536f0329dff5bf503feacaa7fe387d52845e",
+      "ref": "refs/heads/main"
+    },
+    "aio-geo-protocol": {
+      "repo": "DigitalCurrensy/aio-geo-protocol",
+      "sha": "ebc787311de3c018fb73b21c060b9d50bb02b3dd",
+      "ref": "refs/heads/main"
+    },
+    "agent-skills": {
+      "repo": "DigitalCurrensy/agent-skills",
+      "sha": "d33b8a1ce9670116b0cf11859a2063eb12f3f764",
+      "ref": "refs/heads/main"
+    },
+    "dci-concept-ledger": {
+      "repo": "DigitalCurrensy/dci-concept-ledger",
+      "sha": "049670cca086fa75bb7c0738ff573dfcd756de7c",
+      "ref": "refs/heads/main"
+    }
+  },
+  "event_envelope": {
+    "repo": "DigitalCurrensy/schema-house",
+    "path": "docs/contracts/DciEventEnvelope.v2.1.schema.json",
+    "commit": "1c9297325887cc9323528aff7cc9653964f78203",
+    "blob": "b7d6541726f00d71bfc2911024a447309be728d4",
+    "schema_version": "2.1.0",
+    "instance_version": 2,
+    "product_enum_includes_this_repo": false,
+    "emits_events": false
+  },
+  "api_house": {
+    "commit": "dbdf25ae145c1a7cc3f2cf13454ddb14bb142269",
+    "contracts_openapi_on_that_commit": [
+      "ai-agent-run.openapi.yaml",
+      "common-envelope.openapi.yaml",
+      "music-rights.openapi.yaml",
+      "sports-recruiting.openapi.yaml",
+      "webhooks.openapi.yaml",
+      "workflow-engine.openapi.yaml"
+    ],
+    "rop4_route_file": false,
+    "operations_ts_read": false
+  },
+  "auth": {
+    "account_surface": false,
+    "vendor": "none",
+    "future_sign_in": "DigitalCurrensy/dci-auth",
+    "called": false
+  },
+  "revenue": {
+    "price_cents": 0,
+    "traction_counts": "UNKNOWN",
+    "ledger_return_wired": false,
+    "source": "README.md says the game is free. Concept ledger row 55 notes say no revenue recorded."
+  },
+  "license_notes": "LICENSE is All Rights Reserved. NOTICE forbids relicensing to MIT, Apache, GPL, or CC0. No third-party dependency was added.",
+  "pqc_tls_enabled": false,
+  "rollback_command": "git revert --no-edit <merge-commit-of-this-pr>",
+  "ip_deposit": {
+    "none_reason": "Alignment record only. Nothing moved to dci-toolkit, schema-house, or agent-skills."
+  },
+  "dci_check": {
+    "ran": false,
+    "reason": "dci-check is not on PATH. GitHub code search of DigitalCurrensy/dci-toolkit for dci-check on the default branch returned no file. git ls-remote of that private repo returned Repository not found."
+  }
+}
