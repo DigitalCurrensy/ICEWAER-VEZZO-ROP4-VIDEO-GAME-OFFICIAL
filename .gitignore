@@ -14,3 +14,5 @@ public/assets/
 node_modules/
 public/build/
 dist/
+__pycache__/
+*.pyc
