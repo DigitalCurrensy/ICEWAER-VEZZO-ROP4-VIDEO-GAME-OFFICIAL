@@ -1,0 +1,9 @@
+{
+  "tool": "@aio-geo/cli",
+  "command": "npx @aio-geo/cli@0.3.4 audit",
+  "version_named_by": "DigitalCurrensy/aio-geo-protocol public/.well-known/agent-skills/aio-cli/SKILL.md at commit ebc787311de3c018fb73b21c060b9d50bb02b3dd",
+  "status": "not_run",
+  "reason": "The CLI audits a hostname. This repository is not a deployed host. The official play host is Higgsfield, which is not this tree. Running the CLI against that host would audit a different site. No receipt was produced by the CLI.",
+  "recorded_on": "2026-11-30",
+  "public_files": ["index.html", "llms.txt", "robots.txt", "sitemap.xml"]
+}

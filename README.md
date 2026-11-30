@@ -1,4 +1,4 @@
-# ICEWEAR VEZZO — ROP 4
+# ICEWEAR VEZZO - ROP 4
 ### 6 Mile Night Run
 
 Official playable game for **Rich Off Pints 4**.
@@ -12,7 +12,7 @@ Drive the white ROP 4 sedan through Detroit night traffic. Collect Purple Pints.
 
 Free. No signup. One run is about one minute.
 
-![6 Mile Night Run — title screen](https://d8j0ntlcm91z4.cloudfront.net/user_36SLpLHo0MVI10STslhM0wOZWEK/hf_20260709_091202_d1a6f37d-5a5b-49cc-b979-4fc2afdeb792.png)
+![6 Mile Night Run - title screen](https://d8j0ntlcm91z4.cloudfront.net/user_36SLpLHo0MVI10STslhM0wOZWEK/hf_20260709_091202_d1a6f37d-5a5b-49cc-b979-4fc2afdeb792.png)
 
 Ownership lock: [NOTICE](NOTICE) · [LICENSE](LICENSE)
 
@@ -26,7 +26,7 @@ You are not downloading an app. You open the game in a browser, hit **Play**, an
 
 | | |
 | --- | --- |
-| Title | ICEWEAR VEZZO — ROP 4 — 6 Mile Night Run |
+| Title | ICEWEAR VEZZO - ROP 4 - 6 Mile Night Run |
 | Loop | ~60 seconds per run |
 | Vehicle | White ROP 4 luxury sedan |
 | City | Detroit night |
@@ -46,7 +46,7 @@ Presented by **Iced Up Records**. Campaign site by **Digital Currensy Inc.** Pla
 | Same game (`.app` host) | [blue-cloud-787.higgsfield.app](https://blue-cloud-787.higgsfield.app/) |
 | Official hub | [richoffpints.com](https://richoffpints.com) |
 | Stream ROP 4 | [foundation-media.ffm.to/rop4](https://foundation-media.ffm.to/rop4) |
-| Official visual — *Can't Go For It* | [youtu.be/5SHpv38Vz3I](https://youtu.be/5SHpv38Vz3I) |
+| Official visual - *Can't Go For It* | [youtu.be/5SHpv38Vz3I](https://youtu.be/5SHpv38Vz3I) |
 | Website source | [ICEWEAR-VEZZO-ROP4-WEBSITE](https://github.com/DigitalCurrensy/ICEWEAR-VEZZO-ROP4-WEBSITE) |
 
 ---
@@ -72,13 +72,14 @@ Full guide: [docs/HOW_TO_PLAY.md](docs/HOW_TO_PLAY.md)
 
 ---
 
-## What this repo is — and is not
+## What this repo is - and is not
 
 This repo is the official public record:
 
-- `index.html`, `game.js`, `strings.js` — canvas source
-- `design/` — plan, thresholds, asset map, mobile notes
-- `NOTICE` + `LICENSE` — ownership lock
+- `index.html` - canvas shell. It loads `./game.js`, which is not in this tree.
+- `strings.js` - every on-screen line
+- `design/` - plan, thresholds, asset map, mobile notes
+- `NOTICE` + `LICENSE` - ownership lock
 - Screenshots and how-to-play
 
 This repo does **not** contain the theme song, the 26 MB art pack, or a license to ship Icewear Vezzo.
@@ -95,8 +96,7 @@ Official play stays on Higgsfield. This folder is the record, not the store.
 
 | File | What it is |
 | --- | --- |
-| `index.html` | Canvas shell |
-| `game.js` | The racer |
+| `index.html` | Canvas shell. It loads `./game.js`, which is not in this tree. |
 | `strings.js` | Every on-screen line |
 | `design/` | Design contract and QA notes |
 | `NOTICE` | Plain-English ownership lock |
@@ -106,7 +106,7 @@ Official play stays on Higgsfield. This folder is the record, not the store.
 python3 -m http.server 4173
 ```
 
-Art still loads from the official CDN. Music is not in this repo.
+That command serves this record. `./game.js` is not in the tree, so the module request 404s. The playable build stays at the Higgsfield URL above. Music and the art pack are not in this repo.
 
 ---
 
